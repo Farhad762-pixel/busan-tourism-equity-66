@@ -5,6 +5,10 @@ it does not certify the unavailable 768-row panel. Exact headers, row counts,
 missing values, date ranges and hashes are in the generated local inventory:
 `python scripts/verify_repository.py --output work/audit.json`.
 
+## KTO demand index panel — collection completion 2026-11-30
+
+A user-supplied terminal screenshot reports 3,072 validated rows (406 new in the final run), covering 202201–202512. Expected design: 16 districts × 48 months × food, shopping and accommodation spending demand and spending-per-visit intensity. Values are indices, not KRW. Actual CSV headers, units/scale, source code mappings, missingness and unique keys remain to be independently checked; the CSV is not yet in this repository. See the [dated collection log](COLLECTION_LOG_2026-11-30.md).
+
 ## Processed attractions: 207 rows, 14 columns
 
 Source: Busan Metropolitan City, [Attractions Information Service](https://www.data.go.kr/data/15063481/openapi.do).
