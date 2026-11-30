@@ -32,7 +32,7 @@ actual visits, local revenue or tourist satisfaction.
 
 ## KTO tourism demand index collection — 30 November 2026
 
-The local collector reports **3,072 of 3,072 records valid**, including 406 new downloads in the final run, for January 2022–December 2025 (16 districts × 48 months × four planned indicators). These are tourism indices, not KRW or verified foreign-only expenditure. The actual CSV remains on the user's Mac and has not been inspected or committed. The [dated collection log](docs/data_sources/COLLECTION_LOG_2026-11-30.md) records sources, official catalog permissions, validation evidence and outstanding checks. Public transport travel times, a larger independent human relevance study, and held-out integrated comparisons remain pending.
+The local collector reports **3,072 of 3,072 records valid**, including 406 new downloads in the final run, for January 2022–December 2025 (16 districts × 48 months × four planned indicators). These are tourism indices, not KRW or verified foreign-only expenditure. The [original CSV](data/raw/kto_busan_indices_202201_202512.csv) is now published unchanged on main and independently validated: 3,072 unique keys, 9 columns, zero missing combinations, blank fields or non-numeric/non-finite index values; 768 records per indicator. The [dated collection log](docs/data_sources/COLLECTION_LOG_2026-11-30.md) records sources, official catalog permissions, validation evidence and outstanding checks. Public transport travel times, a larger independent human relevance study, and held-out integrated comparisons remain pending.
 
 ## Data and provenance
 
@@ -56,8 +56,7 @@ for October 2025–September 2026. They must not be used as the research panel.
 Haeundae total-consumption headers use million KRW; industry data use thousand
 KRW. Original foreign-card filter settings need confirmation.
 
-No new source datasets are published in this update. Existing files are
-preserved; their presence in Git does not establish reuse rights. New raw data,
+The KTO demand-index CSV is published under the two checked public API catalog permissions described in the dated log. Other existing files are preserved; their presence in Git does not establish reuse rights. New raw data,
 private panels, combined JSON and credentials are ignored pending review.
 
 ## Two distinct recommendation models
