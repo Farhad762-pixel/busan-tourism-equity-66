@@ -30,6 +30,10 @@ district visibility and economic-undercapture signals. It is not a claim that
 commercial platforms caused inequality, or that simulated exposure increased
 actual visits, local revenue or tourist satisfaction.
 
+## KTO tourism demand index collection — 30 November 2026
+
+The local collector reports **3,072 of 3,072 records valid**, including 406 new downloads in the final run, for January 2022–December 2025 (16 districts × 48 months × four planned indicators). These are tourism indices, not KRW or verified foreign-only expenditure. The actual CSV remains on the user's Mac and has not been inspected or committed. The [dated collection log](docs/data_sources/COLLECTION_LOG_2026-11-30.md) records sources, official catalog permissions, validation evidence and outstanding checks. Public transport travel times, a larger independent human relevance study, and held-out integrated comparisons remain pending.
+
 ## Data and provenance
 
 | Material | Available in this repository | Verification |
