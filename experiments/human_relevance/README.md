@@ -39,3 +39,7 @@ The original private source files and script have already been rerun in an isola
 **Privacy and ethics:** Do not put individual ratings, confidence scores, policy/rank key, original respondent files, or workbook with item-level tabs on public GitHub. Check voluntary consent, relevant ethics/IRB requirements and your supervisor's guidance before disseminating human-subject findings. No identifying demographics are present in the public aggregates.
 
 **Limits:** Two reviewers, six searches, 0="cannot judge" is excluded, and complete-case exclusion may bias results. No actual spending, travel or satisfaction was measured.
+
+## Planned expanded seven-reviewer evaluation (2026-12-01)
+
+See [draft protocol](SEVEN_REVIEWER_PROTOCOL_2026-12-01.md) and [offline survey generator](generate_seven_reviewer_survey.py). This is a separate, proposed exploratory evaluation; no new ratings collected. The preview uses the existing distribution proxy and cannot be treated as final economic-model evidence. Final model rankings and ethics approval are pending.
