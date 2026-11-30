@@ -228,3 +228,7 @@ The 48 fixed searches are a **development benchmark**, not held-out evidence.
 ## New manuscript draft — 13 November 2026
 
 [Read the full Introduction and Related Work draft](manuscript/INTRODUCTION_AND_RELATED_WORK_2026-11-13.md) with a checked bibliography and a cautious research-gap synthesis. The research gap remains **provisional**, and the official visitor-count estimates are **not deduplicated district residents or unique tourists**.
+
+## Seven-reviewer relevance evaluation — 1 December 2026
+
+A [draft protocol](experiments/human_relevance/SEVEN_REVIEWER_PROTOCOL_2026-12-01.md) and [survey generator](experiments/human_relevance/generate_seven_reviewer_survey.py) now support seven independent reviewers, three ratings per pooled query–attraction pair and up to 405 ratings across nine queries and three proposed policies at top five. The current prototype preview is not a final model evaluation. Recruitment, ethics review, final rankings, form testing and actual response collection remain pending.
