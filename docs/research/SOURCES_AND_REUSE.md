@@ -1,5 +1,9 @@
 # Official sources, provenance and reuse review
 
+## KTO tourism demand index API collection — 2026-11-30
+
+The official [resource demand catalog (15152138)](https://www.data.go.kr/data/15152138/openapi.do) and [demand strength catalog (15151868)](https://www.data.go.kr/data/15151868/openapi.do) both display no restriction in the permission-scope field, checked 2026-11-30. This is distinct from the unconfirmed reuse terms for historical Data Lab exports below. The actual combined CSV and request mappings must be inspected before public release. See the [collection log](../data_sources/COLLECTION_LOG_2026-11-30.md) for provenance, coverage, evidence and limitations.
+
 ## Foreign tourist activity and spending
 
 **Provider:** Korea Tourism Data Lab (Korea Tourism Organization).
