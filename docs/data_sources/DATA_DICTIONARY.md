@@ -5,9 +5,30 @@ it does not certify the unavailable 768-row panel. Exact headers, row counts,
 missing values, date ranges and hashes are in the generated local inventory:
 `python scripts/verify_repository.py --output work/audit.json`.
 
-## KTO demand index panel — collection completion 2026-11-30
+## KTO demand index panel — collected and independently validated 2026-11-30
 
-A user-supplied terminal screenshot reports 3,072 validated rows (406 new in the final run), covering 202201–202512. Expected design: 16 districts × 48 months × food, shopping and accommodation spending demand and spending-per-visit intensity. Values are indices, not KRW. Actual CSV headers, units/scale, source code mappings, missingness and unique keys remain to be independently checked; the CSV is not yet in this repository. See the [dated collection log](COLLECTION_LOG_2026-11-30.md).
+[Original CSV](../../data/raw/kto_busan_indices_202201_202512.csv): 3,072 rows, nine columns, 16 districts × 48 months × four indicators. Unique keys, coverage, nonempty fields, finite numeric values and source filenames verified. Raw API responses are not supplied.
+
+| Field | Meaning |
+|---|---|
+| month | Observation month, YYYYMM (202201–202512) |
+| district_code | Five-digit administrative district identifier |
+| district | English district name |
+| indicator | Stable English indicator identifier |
+| metric_code | Official API indicator code |
+| indicator_label_ko | Korean indicator label |
+| index_value | Numeric KTO demand index; not KRW |
+| unit | Literal KTO index (NOT KRW) |
+| source_file | Original JSON basename; not an included raw file |
+
+| Indicator | Code | Source catalog | Rows |
+|---|---:|---|---:|
+| food_spending_demand | 1106 | 15152138 | 768 |
+| shopping_spending_demand | 1105 | 15152138 | 768 |
+| accommodation_spending_demand | 1107 | 15152138 | 768 |
+| spending_per_visit_intensity | 2203 | 15151868 | 768 |
+
+Values span 51.77–181.74 across the four indicators. Normalization, population coverage and source-response equality are not independently established. Do not interpret as monetary amounts or foreign-only spending. See [collection log](COLLECTION_LOG_2026-11-30.md) for dates, hashes, license and checks.
 
 ## Processed attractions: 207 rows, 14 columns
 
