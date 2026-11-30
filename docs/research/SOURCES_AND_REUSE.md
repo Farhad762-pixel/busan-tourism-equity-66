@@ -2,7 +2,7 @@
 
 ## KTO tourism demand index API collection — 2026-11-30
 
-The official [resource demand catalog (15152138)](https://www.data.go.kr/data/15152138/openapi.do) and [demand strength catalog (15151868)](https://www.data.go.kr/data/15151868/openapi.do) both display no restriction in the permission-scope field, checked 2026-11-30. This is distinct from the unconfirmed reuse terms for historical Data Lab exports below. The actual combined CSV and request mappings must be inspected before public release. See the [collection log](../data_sources/COLLECTION_LOG_2026-11-30.md) for provenance, coverage, evidence and limitations.
+The official [resource demand catalog (15152138)](https://www.data.go.kr/data/15152138/openapi.do) and [demand strength catalog (15151868)](https://www.data.go.kr/data/15151868/openapi.do) both display no restriction in the permission-scope field, checked 2026-11-30. This is distinct from the unconfirmed reuse terms for historical Data Lab exports below. The uploaded combined CSV was independently inspected on 2026-11-30; its four metric codes match these catalogs, and its nine fields contain no obvious credentials. The original CSV was published byte-for-byte at [data/raw/kto_busan_indices_202201_202512.csv](../../data/raw/kto_busan_indices_202201_202512.csv). Raw responses and exact request parameters were not supplied; this release does not extend to historical Data Lab exports. See the [collection log](../data_sources/COLLECTION_LOG_2026-11-30.md) for provenance, coverage, checksum, validation evidence and limitations.
 
 ## Foreign tourist activity and spending
 
