@@ -43,3 +43,17 @@ The original private source files and script have already been rerun in an isola
 ## Planned expanded seven-reviewer evaluation (2026-12-01)
 
 See [draft protocol](SEVEN_REVIEWER_PROTOCOL_2026-12-01.md) and [offline survey generator](generate_seven_reviewer_survey.py). This is a separate, proposed exploratory evaluation; no new ratings collected. The preview uses the existing distribution proxy and cannot be treated as final economic-model evidence. Final model rankings and ethics approval are pending.
+
+## Visual online survey (2026-12-01)
+
+[Online exporter](export_online_survey.py) creates a private Google Apps Script web app from the seven-reviewer survey generator output. It provides a single mobile-friendly URL after the researcher deploys it under their own Google account, individual random access codes, progress bar, rating cards, and one submission per code in a private spreadsheet. Optional photos require a complete rights-cleared, credited image manifest; text-only is the default. Preview outputs are not research data. The final model rankings, ethics review, approved participant information, deployment and end-to-end testing remain outstanding. Do not publish generated Code.gs, participant codes or responses on public GitHub.
+
+Preview setup on Mac:
+
+```sh
+python3 experiments/human_relevance/generate_seven_reviewer_survey.py --preview --output work/online_preview
+python3 experiments/human_relevance/export_online_survey.py --survey work/online_preview
+pbcopy < work/online_preview/online/Code.gs
+```
+
+Create a project at https://script.google.com/, paste the copied Code.gs, save, run setup once and authorize spreadsheet creation. Deploy as a web app executing as the owner with access set to Anyone if allowed by the Google account. Copy the deployed /exec URL and distribute only after review; for preview, use a test code and do not recruit participants. Test a complete submission and verify spreadsheet privacy. The generated PRIVATE_participant_codes.csv is kept locally. Generate a separate fresh project and final output after approval; do not reuse the test spreadsheet. No live survey URL has been created in this conversation.
