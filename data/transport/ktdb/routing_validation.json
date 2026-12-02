@@ -1,0 +1,32 @@
+{
+  "input_sha256": "c7b8f7329d7a809723605c5ad3d450c0ada890226a9d34419ef4c277332d4562",
+  "stops": 10411,
+  "routes": 370,
+  "trips": 20976,
+  "connections": 1473331,
+  "synthetic_assertions": "passed",
+  "monotonic_radius_check": "passed",
+  "configs": [
+    {
+      "radius_m": 0,
+      "edges_including_self": 10433,
+      "explicit_transfer_rows": 22
+    },
+    {
+      "radius_m": 300,
+      "edges_including_self": 109247,
+      "explicit_transfer_rows": 22
+    },
+    {
+      "radius_m": 500,
+      "edges_including_self": 238443,
+      "explicit_transfer_rows": 22
+    }
+  ],
+  "station_pairs_per_departure": 72,
+  "departure_hours": [
+    9,
+    12,
+    17
+  ]
+}
