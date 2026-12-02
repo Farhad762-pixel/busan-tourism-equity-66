@@ -1,0 +1,4 @@
+scenario,speed_m_s,detour_factor,boarding_buffer_seconds,finite_cases,median_minutes,median_paired_change_minutes,max_absolute_change_minutes,spearman_attraction_medians,top20_overlap
+base,1.2,1.3,120,4752,55.983333333333334,0,0,1,20
+fast,1.5,1.1,60,4752,51.483333333333334,-2.533333333333333,102.78333333333333,0.9711405754385348,18
+slow,0.8,1.6,180,4752,63.25,5.691666666666666,61.28333333333333,0.9740527244074831,14
