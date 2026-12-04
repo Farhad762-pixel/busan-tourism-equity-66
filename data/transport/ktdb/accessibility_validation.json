@@ -1,0 +1,219 @@
+{
+  "feed_sha256": "c7b8f7329d7a809723605c5ad3d450c0ada890226a9d34419ef4c277332d4562",
+  "boundary_year": 2024,
+  "catalog_count": 207,
+  "coordinate_status": {
+    "match": 200,
+    "district_mismatch": 5,
+    "outside": 2
+  },
+  "coverage": {
+    "300": {
+      "all": 160,
+      "district_match": 155
+    },
+    "500": {
+      "all": 182,
+      "district_match": 176
+    },
+    "800": {
+      "all": 198,
+      "district_match": 191
+    }
+  },
+  "reference_checks": [
+    {
+      "origin": "Busan Station",
+      "hour": 9,
+      "mismatches": 0,
+      "rounds": 6
+    },
+    {
+      "origin": "Seomyeon L1",
+      "hour": 9,
+      "mismatches": 0,
+      "rounds": 6
+    },
+    {
+      "origin": "Haeundae",
+      "hour": 9,
+      "mismatches": 0,
+      "rounds": 7
+    },
+    {
+      "origin": "Gwangan",
+      "hour": 9,
+      "mismatches": 0,
+      "rounds": 7
+    },
+    {
+      "origin": "Dadaepo Beach",
+      "hour": 9,
+      "mismatches": 0,
+      "rounds": 7
+    },
+    {
+      "origin": "Osiria",
+      "hour": 9,
+      "mismatches": 0,
+      "rounds": 7
+    },
+    {
+      "origin": "Gijang",
+      "hour": 9,
+      "mismatches": 0,
+      "rounds": 7
+    },
+    {
+      "origin": "Sasang L2",
+      "hour": 9,
+      "mismatches": 0,
+      "rounds": 6
+    },
+    {
+      "origin": "Gimhae Airport LRT",
+      "hour": 9,
+      "mismatches": 0,
+      "rounds": 7
+    },
+    {
+      "origin": "Busan Station",
+      "hour": 12,
+      "mismatches": 0,
+      "rounds": 6
+    },
+    {
+      "origin": "Seomyeon L1",
+      "hour": 12,
+      "mismatches": 0,
+      "rounds": 6
+    },
+    {
+      "origin": "Haeundae",
+      "hour": 12,
+      "mismatches": 0,
+      "rounds": 7
+    },
+    {
+      "origin": "Gwangan",
+      "hour": 12,
+      "mismatches": 0,
+      "rounds": 7
+    },
+    {
+      "origin": "Dadaepo Beach",
+      "hour": 12,
+      "mismatches": 0,
+      "rounds": 6
+    },
+    {
+      "origin": "Osiria",
+      "hour": 12,
+      "mismatches": 0,
+      "rounds": 6
+    },
+    {
+      "origin": "Gijang",
+      "hour": 12,
+      "mismatches": 0,
+      "rounds": 7
+    },
+    {
+      "origin": "Sasang L2",
+      "hour": 12,
+      "mismatches": 0,
+      "rounds": 7
+    },
+    {
+      "origin": "Gimhae Airport LRT",
+      "hour": 12,
+      "mismatches": 0,
+      "rounds": 7
+    },
+    {
+      "origin": "Busan Station",
+      "hour": 17,
+      "mismatches": 0,
+      "rounds": 7
+    },
+    {
+      "origin": "Seomyeon L1",
+      "hour": 17,
+      "mismatches": 0,
+      "rounds": 6
+    },
+    {
+      "origin": "Haeundae",
+      "hour": 17,
+      "mismatches": 0,
+      "rounds": 7
+    },
+    {
+      "origin": "Gwangan",
+      "hour": 17,
+      "mismatches": 0,
+      "rounds": 7
+    },
+    {
+      "origin": "Dadaepo Beach",
+      "hour": 17,
+      "mismatches": 0,
+      "rounds": 7
+    },
+    {
+      "origin": "Osiria",
+      "hour": 17,
+      "mismatches": 0,
+      "rounds": 6
+    },
+    {
+      "origin": "Gijang",
+      "hour": 17,
+      "mismatches": 0,
+      "rounds": 6
+    },
+    {
+      "origin": "Sasang L2",
+      "hour": 17,
+      "mismatches": 0,
+      "rounds": 7
+    },
+    {
+      "origin": "Gimhae Airport LRT",
+      "hour": 17,
+      "mismatches": 0,
+      "rounds": 8
+    }
+  ],
+  "summary": [
+    {
+      "egress_radius_m": 300,
+      "size": 5589,
+      "count": 4185,
+      "median": 3354.0,
+      "min": 151.0,
+      "max": 13026.0
+    },
+    {
+      "egress_radius_m": 500,
+      "size": 5589,
+      "count": 4752,
+      "median": 3359.0,
+      "min": 151.0,
+      "max": 12276.0
+    },
+    {
+      "egress_radius_m": 800,
+      "size": 5589,
+      "count": 5130,
+      "median": 3366.0,
+      "min": 151.0,
+      "max": 12276.0
+    }
+  ],
+  "full_coverage_500": 176,
+  "partial_coverage_500": 0,
+  "unreachable_500": 31,
+  "nearest_median": 160.62725681068142,
+  "nearest_max": 1958.197950439719
+}

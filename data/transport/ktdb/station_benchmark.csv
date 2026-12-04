@@ -1,0 +1,649 @@
+radius_m,departure,origin,destination,elapsed_seconds
+0,09:00,Busan Station,Seomyeon L1,705
+0,09:00,Busan Station,Haeundae,3105
+0,09:00,Busan Station,Gwangan,2365
+0,09:00,Busan Station,Dadaepo Beach,2400
+0,09:00,Busan Station,Osiria,3120
+0,09:00,Busan Station,Gijang,3450
+0,09:00,Busan Station,Sasang L2,1900
+0,09:00,Busan Station,Gimhae Airport LRT,2767
+0,09:00,Seomyeon L1,Busan Station,760
+0,09:00,Seomyeon L1,Haeundae,2745
+0,09:00,Seomyeon L1,Gwangan,2095
+0,09:00,Seomyeon L1,Dadaepo Beach,3120
+0,09:00,Seomyeon L1,Osiria,3120
+0,09:00,Seomyeon L1,Gijang,3450
+0,09:00,Seomyeon L1,Sasang L2,4060
+0,09:00,Seomyeon L1,Gimhae Airport LRT,3177
+0,09:00,Haeundae,Busan Station,2950
+0,09:00,Haeundae,Seomyeon L1,2695
+0,09:00,Haeundae,Gwangan,745
+0,09:00,Haeundae,Dadaepo Beach,5310
+0,09:00,Haeundae,Osiria,1590
+0,09:00,Haeundae,Gijang,1920
+0,09:00,Haeundae,Sasang L2,2710
+0,09:00,Haeundae,Gimhae Airport LRT,3471
+0,09:00,Gwangan,Busan Station,2230
+0,09:00,Gwangan,Seomyeon L1,1945
+0,09:00,Gwangan,Haeundae,735
+0,09:00,Gwangan,Dadaepo Beach,4590
+0,09:00,Gwangan,Osiria,1590
+0,09:00,Gwangan,Gijang,1920
+0,09:00,Gwangan,Sasang L2,2170
+0,09:00,Gwangan,Gimhae Airport LRT,3119
+0,09:00,Dadaepo Beach,Busan Station,2295
+0,09:00,Dadaepo Beach,Seomyeon L1,2925
+0,09:00,Dadaepo Beach,Haeundae,5295
+0,09:00,Dadaepo Beach,Gwangan,4570
+0,09:00,Dadaepo Beach,Osiria,6840
+0,09:00,Dadaepo Beach,Gijang,7170
+0,09:00,Dadaepo Beach,Sasang L2,4060
+0,09:00,Dadaepo Beach,Gimhae Airport LRT,4879
+0,09:00,Osiria,Busan Station,3340
+0,09:00,Osiria,Seomyeon L1,2695
+0,09:00,Osiria,Haeundae,1545
+0,09:00,Osiria,Gwangan,1825
+0,09:00,Osiria,Dadaepo Beach,5700
+0,09:00,Osiria,Gijang,570
+0,09:00,Osiria,Sasang L2,3790
+0,09:00,Osiria,Gimhae Airport LRT,4527
+0,09:00,Gijang,Busan Station,4510
+0,09:00,Gijang,Seomyeon L1,3865
+0,09:00,Gijang,Haeundae,2445
+0,09:00,Gijang,Gwangan,2665
+0,09:00,Gijang,Dadaepo Beach,6870
+0,09:00,Gijang,Osiria,1110
+0,09:00,Gijang,Sasang L2,4630
+0,09:00,Gijang,Gimhae Airport LRT,5289
+0,09:00,Sasang L2,Busan Station,1870
+0,09:00,Sasang L2,Seomyeon L1,1905
+0,09:00,Sasang L2,Haeundae,2745
+0,09:00,Sasang L2,Gwangan,2020
+0,09:00,Sasang L2,Dadaepo Beach,4230
+0,09:00,Sasang L2,Osiria,4470
+0,09:00,Sasang L2,Gijang,4800
+0,09:00,Sasang L2,Gimhae Airport LRT,4585
+0,09:00,Gimhae Airport LRT,Busan Station,2590
+0,09:00,Gimhae Airport LRT,Seomyeon L1,2305
+0,09:00,Gimhae Airport LRT,Haeundae,3465
+0,09:00,Gimhae Airport LRT,Gwangan,2740
+0,09:00,Gimhae Airport LRT,Dadaepo Beach,4950
+0,09:00,Gimhae Airport LRT,Osiria,4470
+0,09:00,Gimhae Airport LRT,Gijang,4800
+0,09:00,Gimhae Airport LRT,Sasang L2,1360
+0,12:00,Busan Station,Seomyeon L1,735
+0,12:00,Busan Station,Haeundae,2895
+0,12:00,Busan Station,Gwangan,2170
+0,12:00,Busan Station,Dadaepo Beach,2700
+0,12:00,Busan Station,Osiria,3120
+0,12:00,Busan Station,Gijang,3450
+0,12:00,Busan Station,Sasang L2,2050
+0,12:00,Busan Station,Gimhae Airport LRT,2879
+0,12:00,Seomyeon L1,Busan Station,730
+0,12:00,Seomyeon L1,Haeundae,2895
+0,12:00,Seomyeon L1,Gwangan,2185
+0,12:00,Seomyeon L1,Dadaepo Beach,3090
+0,12:00,Seomyeon L1,Osiria,3120
+0,12:00,Seomyeon L1,Gijang,3450
+0,12:00,Seomyeon L1,Sasang L2,4150
+0,12:00,Seomyeon L1,Gimhae Airport LRT,3641
+0,12:00,Haeundae,Busan Station,3070
+0,12:00,Haeundae,Seomyeon L1,2815
+0,12:00,Haeundae,Gwangan,925
+0,12:00,Haeundae,Dadaepo Beach,5430
+0,12:00,Haeundae,Osiria,3120
+0,12:00,Haeundae,Gijang,3450
+0,12:00,Haeundae,Sasang L2,2890
+0,12:00,Haeundae,Gimhae Airport LRT,3583
+0,12:00,Gwangan,Busan Station,2290
+0,12:00,Gwangan,Seomyeon L1,2035
+0,12:00,Gwangan,Haeundae,795
+0,12:00,Gwangan,Dadaepo Beach,4650
+0,12:00,Gwangan,Osiria,3120
+0,12:00,Gwangan,Gijang,3450
+0,12:00,Gwangan,Sasang L2,2050
+0,12:00,Gwangan,Gimhae Airport LRT,2879
+0,12:00,Dadaepo Beach,Busan Station,2445
+0,12:00,Dadaepo Beach,Seomyeon L1,3075
+0,12:00,Dadaepo Beach,Haeundae,5415
+0,12:00,Dadaepo Beach,Gwangan,4690
+0,12:00,Dadaepo Beach,Osiria,6450
+0,12:00,Dadaepo Beach,Gijang,6780
+0,12:00,Dadaepo Beach,Sasang L2,4570
+0,12:00,Dadaepo Beach,Gimhae Airport LRT,5343
+0,12:00,Osiria,Busan Station,3460
+0,12:00,Osiria,Seomyeon L1,2815
+0,12:00,Osiria,Haeundae,1635
+0,12:00,Osiria,Gwangan,1765
+0,12:00,Osiria,Dadaepo Beach,5820
+0,12:00,Osiria,Gijang,1650
+0,12:00,Osiria,Sasang L2,3730
+0,12:00,Osiria,Gimhae Airport LRT,4345
+0,12:00,Gijang,Busan Station,5410
+0,12:00,Gijang,Seomyeon L1,4765
+0,12:00,Gijang,Haeundae,3315
+0,12:00,Gijang,Gwangan,3865
+0,12:00,Gijang,Dadaepo Beach,7770
+0,12:00,Gijang,Osiria,2010
+0,12:00,Gijang,Sasang L2,5830
+0,12:00,Gijang,Gimhae Airport LRT,6105
+0,12:00,Sasang L2,Busan Station,2290
+0,12:00,Sasang L2,Seomyeon L1,2035
+0,12:00,Sasang L2,Haeundae,2895
+0,12:00,Sasang L2,Gwangan,2170
+0,12:00,Sasang L2,Dadaepo Beach,4650
+0,12:00,Sasang L2,Osiria,4800
+0,12:00,Sasang L2,Gijang,5130
+0,12:00,Sasang L2,Gimhae Airport LRT,4697
+0,12:00,Gimhae Airport LRT,Busan Station,3070
+0,12:00,Gimhae Airport LRT,Seomyeon L1,2815
+0,12:00,Gimhae Airport LRT,Haeundae,3735
+0,12:00,Gimhae Airport LRT,Gwangan,3010
+0,12:00,Gimhae Airport LRT,Dadaepo Beach,5430
+0,12:00,Gimhae Airport LRT,Osiria,4800
+0,12:00,Gimhae Airport LRT,Gijang,5130
+0,12:00,Gimhae Airport LRT,Sasang L2,1630
+0,17:00,Busan Station,Seomyeon L1,645
+0,17:00,Busan Station,Haeundae,2895
+0,17:00,Busan Station,Gwangan,2170
+0,17:00,Busan Station,Dadaepo Beach,2640
+0,17:00,Busan Station,Osiria,3930
+0,17:00,Busan Station,Gijang,4260
+0,17:00,Busan Station,Sasang L2,2050
+0,17:00,Busan Station,Gimhae Airport LRT,2919
+0,17:00,Seomyeon L1,Busan Station,880
+0,17:00,Seomyeon L1,Haeundae,2595
+0,17:00,Seomyeon L1,Gwangan,2185
+0,17:00,Seomyeon L1,Dadaepo Beach,3240
+0,17:00,Seomyeon L1,Osiria,2520
+0,17:00,Seomyeon L1,Gijang,2850
+0,17:00,Seomyeon L1,Sasang L2,2885
+0,17:00,Seomyeon L1,Gimhae Airport LRT,3241
+0,17:00,Haeundae,Busan Station,2980
+0,17:00,Haeundae,Seomyeon L1,2635
+0,17:00,Haeundae,Gwangan,985
+0,17:00,Haeundae,Dadaepo Beach,5340
+0,17:00,Haeundae,Osiria,2520
+0,17:00,Haeundae,Gijang,2850
+0,17:00,Haeundae,Sasang L2,2950
+0,17:00,Haeundae,Gimhae Airport LRT,3711
+0,17:00,Gwangan,Busan Station,2080
+0,17:00,Gwangan,Seomyeon L1,1845
+0,17:00,Gwangan,Haeundae,765
+0,17:00,Gwangan,Dadaepo Beach,4440
+0,17:00,Gwangan,Osiria,2520
+0,17:00,Gwangan,Gijang,2850
+0,17:00,Gwangan,Sasang L2,2050
+0,17:00,Gwangan,Gimhae Airport LRT,2919
+0,17:00,Dadaepo Beach,Busan Station,2475
+0,17:00,Dadaepo Beach,Seomyeon L1,3105
+0,17:00,Dadaepo Beach,Haeundae,5295
+0,17:00,Dadaepo Beach,Gwangan,4570
+0,17:00,Dadaepo Beach,Osiria,5880
+0,17:00,Dadaepo Beach,Gijang,6210
+0,17:00,Dadaepo Beach,Sasang L2,4450
+0,17:00,Dadaepo Beach,Gimhae Airport LRT,5295
+0,17:00,Osiria,Busan Station,3880
+0,17:00,Osiria,Seomyeon L1,3235
+0,17:00,Osiria,Haeundae,1995
+0,17:00,Osiria,Gwangan,2185
+0,17:00,Osiria,Dadaepo Beach,6240
+0,17:00,Osiria,Gijang,450
+0,17:00,Osiria,Sasang L2,4150
+0,17:00,Osiria,Gimhae Airport LRT,4561
+0,17:00,Gijang,Busan Station,3880
+0,17:00,Gijang,Seomyeon L1,3235
+0,17:00,Gijang,Haeundae,1995
+0,17:00,Gijang,Gwangan,2185
+0,17:00,Gijang,Dadaepo Beach,6240
+0,17:00,Gijang,Osiria,630
+0,17:00,Gijang,Sasang L2,4150
+0,17:00,Gijang,Gimhae Airport LRT,4561
+0,17:00,Sasang L2,Busan Station,2080
+0,17:00,Sasang L2,Seomyeon L1,1845
+0,17:00,Sasang L2,Haeundae,2895
+0,17:00,Sasang L2,Gwangan,2170
+0,17:00,Sasang L2,Dadaepo Beach,4440
+0,17:00,Sasang L2,Osiria,3930
+0,17:00,Sasang L2,Gijang,4260
+0,17:00,Sasang L2,Gimhae Airport LRT,2185
+0,17:00,Gimhae Airport LRT,Busan Station,2980
+0,17:00,Gimhae Airport LRT,Seomyeon L1,2865
+0,17:00,Gimhae Airport LRT,Haeundae,3795
+0,17:00,Gimhae Airport LRT,Gwangan,3070
+0,17:00,Gimhae Airport LRT,Dadaepo Beach,5340
+0,17:00,Gimhae Airport LRT,Osiria,4920
+0,17:00,Gimhae Airport LRT,Gijang,5250
+0,17:00,Gimhae Airport LRT,Sasang L2,1685
+300,09:00,Busan Station,Seomyeon L1,705
+300,09:00,Busan Station,Haeundae,2745
+300,09:00,Busan Station,Gwangan,2020
+300,09:00,Busan Station,Dadaepo Beach,2400
+300,09:00,Busan Station,Osiria,3120
+300,09:00,Busan Station,Gijang,3450
+300,09:00,Busan Station,Sasang L2,1900
+300,09:00,Busan Station,Gimhae Airport LRT,2767
+300,09:00,Seomyeon L1,Busan Station,760
+300,09:00,Seomyeon L1,Haeundae,2745
+300,09:00,Seomyeon L1,Gwangan,2020
+300,09:00,Seomyeon L1,Dadaepo Beach,3120
+300,09:00,Seomyeon L1,Osiria,3120
+300,09:00,Seomyeon L1,Gijang,3450
+300,09:00,Seomyeon L1,Sasang L2,2170
+300,09:00,Seomyeon L1,Gimhae Airport LRT,3119
+300,09:00,Haeundae,Busan Station,2950
+300,09:00,Haeundae,Seomyeon L1,2565
+300,09:00,Haeundae,Gwangan,745
+300,09:00,Haeundae,Dadaepo Beach,5310
+300,09:00,Haeundae,Osiria,1590
+300,09:00,Haeundae,Gijang,1920
+300,09:00,Haeundae,Sasang L2,2710
+300,09:00,Haeundae,Gimhae Airport LRT,3471
+300,09:00,Gwangan,Busan Station,2230
+300,09:00,Gwangan,Seomyeon L1,1945
+300,09:00,Gwangan,Haeundae,735
+300,09:00,Gwangan,Dadaepo Beach,4590
+300,09:00,Gwangan,Osiria,1590
+300,09:00,Gwangan,Gijang,1920
+300,09:00,Gwangan,Sasang L2,2170
+300,09:00,Gwangan,Gimhae Airport LRT,3119
+300,09:00,Dadaepo Beach,Busan Station,2295
+300,09:00,Dadaepo Beach,Seomyeon L1,2925
+300,09:00,Dadaepo Beach,Haeundae,4905
+300,09:00,Dadaepo Beach,Gwangan,4180
+300,09:00,Dadaepo Beach,Osiria,6840
+300,09:00,Dadaepo Beach,Gijang,7170
+300,09:00,Dadaepo Beach,Sasang L2,3790
+300,09:00,Dadaepo Beach,Gimhae Airport LRT,3119
+300,09:00,Osiria,Busan Station,3340
+300,09:00,Osiria,Seomyeon L1,2695
+300,09:00,Osiria,Haeundae,1545
+300,09:00,Osiria,Gwangan,1825
+300,09:00,Osiria,Dadaepo Beach,5700
+300,09:00,Osiria,Gijang,570
+300,09:00,Osiria,Sasang L2,3790
+300,09:00,Osiria,Gimhae Airport LRT,4527
+300,09:00,Gijang,Busan Station,4510
+300,09:00,Gijang,Seomyeon L1,3865
+300,09:00,Gijang,Haeundae,2445
+300,09:00,Gijang,Gwangan,2665
+300,09:00,Gijang,Dadaepo Beach,6870
+300,09:00,Gijang,Osiria,1110
+300,09:00,Gijang,Sasang L2,4630
+300,09:00,Gijang,Gimhae Airport LRT,5289
+300,09:00,Sasang L2,Busan Station,1870
+300,09:00,Sasang L2,Seomyeon L1,1905
+300,09:00,Sasang L2,Haeundae,2745
+300,09:00,Sasang L2,Gwangan,2020
+300,09:00,Sasang L2,Dadaepo Beach,3600
+300,09:00,Sasang L2,Osiria,4470
+300,09:00,Sasang L2,Gijang,4800
+300,09:00,Sasang L2,Gimhae Airport LRT,1359
+300,09:00,Gimhae Airport LRT,Busan Station,2590
+300,09:00,Gimhae Airport LRT,Seomyeon L1,2305
+300,09:00,Gimhae Airport LRT,Haeundae,3465
+300,09:00,Gimhae Airport LRT,Gwangan,2740
+300,09:00,Gimhae Airport LRT,Dadaepo Beach,3120
+300,09:00,Gimhae Airport LRT,Osiria,4470
+300,09:00,Gimhae Airport LRT,Gijang,4800
+300,09:00,Gimhae Airport LRT,Sasang L2,1360
+300,12:00,Busan Station,Seomyeon L1,735
+300,12:00,Busan Station,Haeundae,2895
+300,12:00,Busan Station,Gwangan,2170
+300,12:00,Busan Station,Dadaepo Beach,2700
+300,12:00,Busan Station,Osiria,3120
+300,12:00,Busan Station,Gijang,3450
+300,12:00,Busan Station,Sasang L2,2050
+300,12:00,Busan Station,Gimhae Airport LRT,2879
+300,12:00,Seomyeon L1,Busan Station,730
+300,12:00,Seomyeon L1,Haeundae,2895
+300,12:00,Seomyeon L1,Gwangan,2170
+300,12:00,Seomyeon L1,Dadaepo Beach,3090
+300,12:00,Seomyeon L1,Osiria,3120
+300,12:00,Seomyeon L1,Gijang,3450
+300,12:00,Seomyeon L1,Sasang L2,2470
+300,12:00,Seomyeon L1,Gimhae Airport LRT,3231
+300,12:00,Haeundae,Busan Station,3070
+300,12:00,Haeundae,Seomyeon L1,2815
+300,12:00,Haeundae,Gwangan,925
+300,12:00,Haeundae,Dadaepo Beach,5430
+300,12:00,Haeundae,Osiria,3120
+300,12:00,Haeundae,Gijang,3450
+300,12:00,Haeundae,Sasang L2,2890
+300,12:00,Haeundae,Gimhae Airport LRT,3583
+300,12:00,Gwangan,Busan Station,2290
+300,12:00,Gwangan,Seomyeon L1,1905
+300,12:00,Gwangan,Haeundae,795
+300,12:00,Gwangan,Dadaepo Beach,4650
+300,12:00,Gwangan,Osiria,3120
+300,12:00,Gwangan,Gijang,3450
+300,12:00,Gwangan,Sasang L2,2050
+300,12:00,Gwangan,Gimhae Airport LRT,2879
+300,12:00,Dadaepo Beach,Busan Station,2445
+300,12:00,Dadaepo Beach,Seomyeon L1,3075
+300,12:00,Dadaepo Beach,Haeundae,5415
+300,12:00,Dadaepo Beach,Gwangan,4690
+300,12:00,Dadaepo Beach,Osiria,6450
+300,12:00,Dadaepo Beach,Gijang,6780
+300,12:00,Dadaepo Beach,Sasang L2,3730
+300,12:00,Dadaepo Beach,Gimhae Airport LRT,3231
+300,12:00,Osiria,Busan Station,3460
+300,12:00,Osiria,Seomyeon L1,2815
+300,12:00,Osiria,Haeundae,1635
+300,12:00,Osiria,Gwangan,1765
+300,12:00,Osiria,Dadaepo Beach,5820
+300,12:00,Osiria,Gijang,1650
+300,12:00,Osiria,Sasang L2,3730
+300,12:00,Osiria,Gimhae Airport LRT,4345
+300,12:00,Gijang,Busan Station,5410
+300,12:00,Gijang,Seomyeon L1,4765
+300,12:00,Gijang,Haeundae,3315
+300,12:00,Gijang,Gwangan,3865
+300,12:00,Gijang,Dadaepo Beach,7770
+300,12:00,Gijang,Osiria,2010
+300,12:00,Gijang,Sasang L2,5830
+300,12:00,Gijang,Gimhae Airport LRT,6105
+300,12:00,Sasang L2,Busan Station,2290
+300,12:00,Sasang L2,Seomyeon L1,2035
+300,12:00,Sasang L2,Haeundae,2895
+300,12:00,Sasang L2,Gwangan,2170
+300,12:00,Sasang L2,Dadaepo Beach,3870
+300,12:00,Sasang L2,Osiria,4800
+300,12:00,Sasang L2,Gijang,5130
+300,12:00,Sasang L2,Gimhae Airport LRT,1471
+300,12:00,Gimhae Airport LRT,Busan Station,3070
+300,12:00,Gimhae Airport LRT,Seomyeon L1,2815
+300,12:00,Gimhae Airport LRT,Haeundae,3735
+300,12:00,Gimhae Airport LRT,Gwangan,3010
+300,12:00,Gimhae Airport LRT,Dadaepo Beach,3480
+300,12:00,Gimhae Airport LRT,Osiria,4800
+300,12:00,Gimhae Airport LRT,Gijang,5130
+300,12:00,Gimhae Airport LRT,Sasang L2,1630
+300,17:00,Busan Station,Seomyeon L1,645
+300,17:00,Busan Station,Haeundae,2895
+300,17:00,Busan Station,Gwangan,2170
+300,17:00,Busan Station,Dadaepo Beach,2640
+300,17:00,Busan Station,Osiria,3930
+300,17:00,Busan Station,Gijang,4260
+300,17:00,Busan Station,Sasang L2,2050
+300,17:00,Busan Station,Gimhae Airport LRT,2919
+300,17:00,Seomyeon L1,Busan Station,880
+300,17:00,Seomyeon L1,Haeundae,2595
+300,17:00,Seomyeon L1,Gwangan,2170
+300,17:00,Seomyeon L1,Dadaepo Beach,3240
+300,17:00,Seomyeon L1,Osiria,2520
+300,17:00,Seomyeon L1,Gijang,2850
+300,17:00,Seomyeon L1,Sasang L2,2050
+300,17:00,Seomyeon L1,Gimhae Airport LRT,2919
+300,17:00,Haeundae,Busan Station,2980
+300,17:00,Haeundae,Seomyeon L1,2635
+300,17:00,Haeundae,Gwangan,985
+300,17:00,Haeundae,Dadaepo Beach,5340
+300,17:00,Haeundae,Osiria,2520
+300,17:00,Haeundae,Gijang,2850
+300,17:00,Haeundae,Sasang L2,2950
+300,17:00,Haeundae,Gimhae Airport LRT,3711
+300,17:00,Gwangan,Busan Station,2080
+300,17:00,Gwangan,Seomyeon L1,1845
+300,17:00,Gwangan,Haeundae,765
+300,17:00,Gwangan,Dadaepo Beach,4440
+300,17:00,Gwangan,Osiria,2520
+300,17:00,Gwangan,Gijang,2850
+300,17:00,Gwangan,Sasang L2,2050
+300,17:00,Gwangan,Gimhae Airport LRT,2919
+300,17:00,Dadaepo Beach,Busan Station,2475
+300,17:00,Dadaepo Beach,Seomyeon L1,3105
+300,17:00,Dadaepo Beach,Haeundae,5295
+300,17:00,Dadaepo Beach,Gwangan,4570
+300,17:00,Dadaepo Beach,Osiria,5880
+300,17:00,Dadaepo Beach,Gijang,6210
+300,17:00,Dadaepo Beach,Sasang L2,3850
+300,17:00,Dadaepo Beach,Gimhae Airport LRT,3447
+300,17:00,Osiria,Busan Station,3880
+300,17:00,Osiria,Seomyeon L1,3235
+300,17:00,Osiria,Haeundae,1995
+300,17:00,Osiria,Gwangan,2185
+300,17:00,Osiria,Dadaepo Beach,6240
+300,17:00,Osiria,Gijang,450
+300,17:00,Osiria,Sasang L2,4150
+300,17:00,Osiria,Gimhae Airport LRT,4561
+300,17:00,Gijang,Busan Station,3880
+300,17:00,Gijang,Seomyeon L1,3235
+300,17:00,Gijang,Haeundae,1995
+300,17:00,Gijang,Gwangan,2185
+300,17:00,Gijang,Dadaepo Beach,6240
+300,17:00,Gijang,Osiria,630
+300,17:00,Gijang,Sasang L2,4150
+300,17:00,Gijang,Gimhae Airport LRT,4561
+300,17:00,Sasang L2,Busan Station,2080
+300,17:00,Sasang L2,Seomyeon L1,1845
+300,17:00,Sasang L2,Haeundae,2895
+300,17:00,Sasang L2,Gwangan,2170
+300,17:00,Sasang L2,Dadaepo Beach,3840
+300,17:00,Sasang L2,Osiria,3930
+300,17:00,Sasang L2,Gijang,4260
+300,17:00,Sasang L2,Gimhae Airport LRT,1599
+300,17:00,Gimhae Airport LRT,Busan Station,2980
+300,17:00,Gimhae Airport LRT,Seomyeon L1,2865
+300,17:00,Gimhae Airport LRT,Haeundae,3795
+300,17:00,Gimhae Airport LRT,Gwangan,3070
+300,17:00,Gimhae Airport LRT,Dadaepo Beach,3840
+300,17:00,Gimhae Airport LRT,Osiria,4920
+300,17:00,Gimhae Airport LRT,Gijang,5250
+300,17:00,Gimhae Airport LRT,Sasang L2,1685
+500,09:00,Busan Station,Seomyeon L1,705
+500,09:00,Busan Station,Haeundae,2745
+500,09:00,Busan Station,Gwangan,2020
+500,09:00,Busan Station,Dadaepo Beach,2400
+500,09:00,Busan Station,Osiria,3120
+500,09:00,Busan Station,Gijang,3450
+500,09:00,Busan Station,Sasang L2,1900
+500,09:00,Busan Station,Gimhae Airport LRT,2767
+500,09:00,Seomyeon L1,Busan Station,760
+500,09:00,Seomyeon L1,Haeundae,2745
+500,09:00,Seomyeon L1,Gwangan,2020
+500,09:00,Seomyeon L1,Dadaepo Beach,3120
+500,09:00,Seomyeon L1,Osiria,3120
+500,09:00,Seomyeon L1,Gijang,3450
+500,09:00,Seomyeon L1,Sasang L2,2170
+500,09:00,Seomyeon L1,Gimhae Airport LRT,3119
+500,09:00,Haeundae,Busan Station,2950
+500,09:00,Haeundae,Seomyeon L1,2565
+500,09:00,Haeundae,Gwangan,745
+500,09:00,Haeundae,Dadaepo Beach,5310
+500,09:00,Haeundae,Osiria,1590
+500,09:00,Haeundae,Gijang,1920
+500,09:00,Haeundae,Sasang L2,2710
+500,09:00,Haeundae,Gimhae Airport LRT,3471
+500,09:00,Gwangan,Busan Station,2230
+500,09:00,Gwangan,Seomyeon L1,1945
+500,09:00,Gwangan,Haeundae,735
+500,09:00,Gwangan,Dadaepo Beach,4590
+500,09:00,Gwangan,Osiria,1590
+500,09:00,Gwangan,Gijang,1920
+500,09:00,Gwangan,Sasang L2,2170
+500,09:00,Gwangan,Gimhae Airport LRT,3119
+500,09:00,Dadaepo Beach,Busan Station,2295
+500,09:00,Dadaepo Beach,Seomyeon L1,2925
+500,09:00,Dadaepo Beach,Haeundae,4905
+500,09:00,Dadaepo Beach,Gwangan,4180
+500,09:00,Dadaepo Beach,Osiria,6840
+500,09:00,Dadaepo Beach,Gijang,7170
+500,09:00,Dadaepo Beach,Sasang L2,3790
+500,09:00,Dadaepo Beach,Gimhae Airport LRT,3119
+500,09:00,Osiria,Busan Station,3340
+500,09:00,Osiria,Seomyeon L1,2695
+500,09:00,Osiria,Haeundae,1545
+500,09:00,Osiria,Gwangan,1825
+500,09:00,Osiria,Dadaepo Beach,5700
+500,09:00,Osiria,Gijang,570
+500,09:00,Osiria,Sasang L2,3790
+500,09:00,Osiria,Gimhae Airport LRT,4527
+500,09:00,Gijang,Busan Station,4510
+500,09:00,Gijang,Seomyeon L1,3865
+500,09:00,Gijang,Haeundae,2445
+500,09:00,Gijang,Gwangan,2665
+500,09:00,Gijang,Dadaepo Beach,6870
+500,09:00,Gijang,Osiria,1110
+500,09:00,Gijang,Sasang L2,4630
+500,09:00,Gijang,Gimhae Airport LRT,5289
+500,09:00,Sasang L2,Busan Station,1870
+500,09:00,Sasang L2,Seomyeon L1,1905
+500,09:00,Sasang L2,Haeundae,2745
+500,09:00,Sasang L2,Gwangan,2020
+500,09:00,Sasang L2,Dadaepo Beach,3600
+500,09:00,Sasang L2,Osiria,4470
+500,09:00,Sasang L2,Gijang,4800
+500,09:00,Sasang L2,Gimhae Airport LRT,1359
+500,09:00,Gimhae Airport LRT,Busan Station,2590
+500,09:00,Gimhae Airport LRT,Seomyeon L1,2305
+500,09:00,Gimhae Airport LRT,Haeundae,3465
+500,09:00,Gimhae Airport LRT,Gwangan,2740
+500,09:00,Gimhae Airport LRT,Dadaepo Beach,3120
+500,09:00,Gimhae Airport LRT,Osiria,4470
+500,09:00,Gimhae Airport LRT,Gijang,4800
+500,09:00,Gimhae Airport LRT,Sasang L2,1360
+500,12:00,Busan Station,Seomyeon L1,735
+500,12:00,Busan Station,Haeundae,2895
+500,12:00,Busan Station,Gwangan,2170
+500,12:00,Busan Station,Dadaepo Beach,2700
+500,12:00,Busan Station,Osiria,3120
+500,12:00,Busan Station,Gijang,3450
+500,12:00,Busan Station,Sasang L2,2050
+500,12:00,Busan Station,Gimhae Airport LRT,2879
+500,12:00,Seomyeon L1,Busan Station,730
+500,12:00,Seomyeon L1,Haeundae,2895
+500,12:00,Seomyeon L1,Gwangan,2170
+500,12:00,Seomyeon L1,Dadaepo Beach,3090
+500,12:00,Seomyeon L1,Osiria,3120
+500,12:00,Seomyeon L1,Gijang,3450
+500,12:00,Seomyeon L1,Sasang L2,2470
+500,12:00,Seomyeon L1,Gimhae Airport LRT,3231
+500,12:00,Haeundae,Busan Station,3070
+500,12:00,Haeundae,Seomyeon L1,2815
+500,12:00,Haeundae,Gwangan,925
+500,12:00,Haeundae,Dadaepo Beach,5430
+500,12:00,Haeundae,Osiria,3120
+500,12:00,Haeundae,Gijang,3450
+500,12:00,Haeundae,Sasang L2,2890
+500,12:00,Haeundae,Gimhae Airport LRT,3583
+500,12:00,Gwangan,Busan Station,2290
+500,12:00,Gwangan,Seomyeon L1,1905
+500,12:00,Gwangan,Haeundae,795
+500,12:00,Gwangan,Dadaepo Beach,4650
+500,12:00,Gwangan,Osiria,3120
+500,12:00,Gwangan,Gijang,3450
+500,12:00,Gwangan,Sasang L2,2050
+500,12:00,Gwangan,Gimhae Airport LRT,2879
+500,12:00,Dadaepo Beach,Busan Station,2445
+500,12:00,Dadaepo Beach,Seomyeon L1,3075
+500,12:00,Dadaepo Beach,Haeundae,5415
+500,12:00,Dadaepo Beach,Gwangan,4690
+500,12:00,Dadaepo Beach,Osiria,6450
+500,12:00,Dadaepo Beach,Gijang,6780
+500,12:00,Dadaepo Beach,Sasang L2,3730
+500,12:00,Dadaepo Beach,Gimhae Airport LRT,3231
+500,12:00,Osiria,Busan Station,3460
+500,12:00,Osiria,Seomyeon L1,2815
+500,12:00,Osiria,Haeundae,1635
+500,12:00,Osiria,Gwangan,1765
+500,12:00,Osiria,Dadaepo Beach,5820
+500,12:00,Osiria,Gijang,1650
+500,12:00,Osiria,Sasang L2,3730
+500,12:00,Osiria,Gimhae Airport LRT,4345
+500,12:00,Gijang,Busan Station,5410
+500,12:00,Gijang,Seomyeon L1,4765
+500,12:00,Gijang,Haeundae,3315
+500,12:00,Gijang,Gwangan,3865
+500,12:00,Gijang,Dadaepo Beach,7770
+500,12:00,Gijang,Osiria,2010
+500,12:00,Gijang,Sasang L2,5830
+500,12:00,Gijang,Gimhae Airport LRT,6105
+500,12:00,Sasang L2,Busan Station,2290
+500,12:00,Sasang L2,Seomyeon L1,2035
+500,12:00,Sasang L2,Haeundae,2895
+500,12:00,Sasang L2,Gwangan,2170
+500,12:00,Sasang L2,Dadaepo Beach,3870
+500,12:00,Sasang L2,Osiria,4800
+500,12:00,Sasang L2,Gijang,5130
+500,12:00,Sasang L2,Gimhae Airport LRT,1471
+500,12:00,Gimhae Airport LRT,Busan Station,3070
+500,12:00,Gimhae Airport LRT,Seomyeon L1,2815
+500,12:00,Gimhae Airport LRT,Haeundae,3735
+500,12:00,Gimhae Airport LRT,Gwangan,3010
+500,12:00,Gimhae Airport LRT,Dadaepo Beach,3480
+500,12:00,Gimhae Airport LRT,Osiria,4800
+500,12:00,Gimhae Airport LRT,Gijang,5130
+500,12:00,Gimhae Airport LRT,Sasang L2,1630
+500,17:00,Busan Station,Seomyeon L1,645
+500,17:00,Busan Station,Haeundae,2895
+500,17:00,Busan Station,Gwangan,2170
+500,17:00,Busan Station,Dadaepo Beach,2640
+500,17:00,Busan Station,Osiria,3930
+500,17:00,Busan Station,Gijang,4260
+500,17:00,Busan Station,Sasang L2,2050
+500,17:00,Busan Station,Gimhae Airport LRT,2919
+500,17:00,Seomyeon L1,Busan Station,880
+500,17:00,Seomyeon L1,Haeundae,2595
+500,17:00,Seomyeon L1,Gwangan,2170
+500,17:00,Seomyeon L1,Dadaepo Beach,3240
+500,17:00,Seomyeon L1,Osiria,2520
+500,17:00,Seomyeon L1,Gijang,2850
+500,17:00,Seomyeon L1,Sasang L2,2050
+500,17:00,Seomyeon L1,Gimhae Airport LRT,2919
+500,17:00,Haeundae,Busan Station,2980
+500,17:00,Haeundae,Seomyeon L1,2635
+500,17:00,Haeundae,Gwangan,985
+500,17:00,Haeundae,Dadaepo Beach,5340
+500,17:00,Haeundae,Osiria,2520
+500,17:00,Haeundae,Gijang,2850
+500,17:00,Haeundae,Sasang L2,2950
+500,17:00,Haeundae,Gimhae Airport LRT,3711
+500,17:00,Gwangan,Busan Station,2080
+500,17:00,Gwangan,Seomyeon L1,1845
+500,17:00,Gwangan,Haeundae,765
+500,17:00,Gwangan,Dadaepo Beach,4440
+500,17:00,Gwangan,Osiria,2520
+500,17:00,Gwangan,Gijang,2850
+500,17:00,Gwangan,Sasang L2,2050
+500,17:00,Gwangan,Gimhae Airport LRT,2919
+500,17:00,Dadaepo Beach,Busan Station,2475
+500,17:00,Dadaepo Beach,Seomyeon L1,3105
+500,17:00,Dadaepo Beach,Haeundae,5295
+500,17:00,Dadaepo Beach,Gwangan,4570
+500,17:00,Dadaepo Beach,Osiria,5880
+500,17:00,Dadaepo Beach,Gijang,6210
+500,17:00,Dadaepo Beach,Sasang L2,3850
+500,17:00,Dadaepo Beach,Gimhae Airport LRT,3447
+500,17:00,Osiria,Busan Station,3880
+500,17:00,Osiria,Seomyeon L1,3235
+500,17:00,Osiria,Haeundae,1995
+500,17:00,Osiria,Gwangan,2185
+500,17:00,Osiria,Dadaepo Beach,6240
+500,17:00,Osiria,Gijang,450
+500,17:00,Osiria,Sasang L2,4150
+500,17:00,Osiria,Gimhae Airport LRT,4561
+500,17:00,Gijang,Busan Station,3880
+500,17:00,Gijang,Seomyeon L1,3235
+500,17:00,Gijang,Haeundae,1995
+500,17:00,Gijang,Gwangan,2185
+500,17:00,Gijang,Dadaepo Beach,6240
+500,17:00,Gijang,Osiria,630
+500,17:00,Gijang,Sasang L2,4150
+500,17:00,Gijang,Gimhae Airport LRT,4561
+500,17:00,Sasang L2,Busan Station,2080
+500,17:00,Sasang L2,Seomyeon L1,1845
+500,17:00,Sasang L2,Haeundae,2895
+500,17:00,Sasang L2,Gwangan,2170
+500,17:00,Sasang L2,Dadaepo Beach,3840
+500,17:00,Sasang L2,Osiria,3930
+500,17:00,Sasang L2,Gijang,4260
+500,17:00,Sasang L2,Gimhae Airport LRT,1599
+500,17:00,Gimhae Airport LRT,Busan Station,2980
+500,17:00,Gimhae Airport LRT,Seomyeon L1,2865
+500,17:00,Gimhae Airport LRT,Haeundae,3795
+500,17:00,Gimhae Airport LRT,Gwangan,3070
+500,17:00,Gimhae Airport LRT,Dadaepo Beach,3840
+500,17:00,Gimhae Airport LRT,Osiria,4920
+500,17:00,Gimhae Airport LRT,Gijang,5250
+500,17:00,Gimhae Airport LRT,Sasang L2,1685

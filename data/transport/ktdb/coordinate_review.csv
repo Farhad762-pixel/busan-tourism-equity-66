@@ -1,0 +1,8 @@
+uc_seq,catalog_district,polygon_district,proposed_district,disposition,source_url,entrance_verified
+348,Haeundae-gu,,Haeundae-gu,multi_site_hold,https://www.visitbusan.net/en/index.do?lang_cd=en&menuCd=DOM_000000201001001000&uc_seq=348,false
+369,Yeongdo-gu,,,bridge_access_hold,https://visitbusan.net/kr/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=369,false
+370,Jung-gu,Seo-gu,,multi_district_hold,https://www.visitbusan.net/index.do?lang_cd=en&menuCd=DOM_000000301001001000&uc_seq=370,false
+371,Nam-gu,Busanjin-gu,,address_polygon_conflict_hold,https://www.busan.go.kr/news/specnews/view?bbsNo=6&dataNo=65844&srchThemeNo=254,false
+2067,Jung-gu,Busanjin-gu,Busanjin-gu,operator_address_supports_label_only,https://busan.gugak.go.kr/ebook4/eng/location.html,false
+2202,Jung-gu,Dong-gu,Dong-gu,district_confirmed_street_number_conflict,https://www.bsdonggu.go.kr/tour/index.donggu?menuCd=DOM_000000313001002000,false
+2275,Jung-gu,Gangseo-gu,Gangseo-gu,official_catalog_text_supports_label_only,https://www.visitbusan.net/en/index.do?lang_cd=en&menuCd=DOM_000000301001001000&uc_seq=2275,false
