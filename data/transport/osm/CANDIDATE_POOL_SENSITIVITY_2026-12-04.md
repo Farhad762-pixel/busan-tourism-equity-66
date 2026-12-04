@@ -1,0 +1,16 @@
+# Candidate-pool coverage sensitivity — 2026-12-04
+
+Computed from existing versioned attraction_coordinate_audit.csv (blob e7de7374b83775d9cfc8c8434b159067d5b65c10) and attraction_walk_summary.csv (blob 9543fc145581eea74d63e46c9135193afcd655c4). Repeated independently using local CSVs and GitHub source text. Restrict to status=match (200 distinct attraction IDs; seven other records excluded). No new entrance coordinates, KakaoMap values or raw transport-stop records used. No model tuning, timetable rerouting or recommendation ranking performed.
+
+For each 300/500/800m threshold, geometric eligibility means at least one alighting candidate within straight-line radius; network eligibility means finite nearest_modeled_distance_m <= threshold for the given pedestrian profile. Missing distance is unknown/not modeled, never real-world inaccessibility. 1500m is bounded network sensitivity only; there is no comparable geometric count. Network distances use January 2025 OSM proxy and March 2025 transit candidate set, with earlier 800m geometric prefilter, 50m snap cap and 1500m routing cap. These are egress eligibility indicators, not complete transit trips or travel times.
+
+| Limit m | Geometric | Conservative | Broader | Both networks | Conservative only | Broader only | Neither |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 300 | 155 | 71 | 95 | 70 | 1 | 25 | 104 |
+| 500 | 176 | 96 | 123 | 95 | 1 | 28 | 76 |
+| 800 | 191 | 111 | 135 | 110 | 1 | 25 | 64 |
+| 1500 | NA | 125 | 151 | 125 | 0 | 26 | 49 |
+
+At 500m, all 123 broader-eligible attractions are also geometric eligible; 53 geometric-eligible are not broader-eligible. The 95 common-network attractions cover 15 districts; Yeonje-gu has no common-eligible attraction (one catalog record). Broader coverage ranges from 3/9 Gangseo-gu and 5/15 Haeundae-gu to 16/18 Jung-gu and 15/17 Dong-gu; Yeonje-gu 1/1 is small denominator. Relative to full 200-attraction district-share distribution, total variation distances are geometric 0.060227, conservative 0.152500, broader 0.133496, common 0.146579. TV = 0.5 sum_d |n_eligible,d/N_eligible - n_catalog,d/200|. This shows supply-composition sensitivity, not spending equity or actual tourist behavior. Coverage can be unequal due to graph assumptions and mapping omissions. Do not infer that stricter graph is more accurate or broader is legally walkable.
+
+Next: use a common candidate pool for within-profile ranking comparisons; report each profile separately and cross-profile pool changes. Test relevance-only, geographic balancing, attraction-count balancing, and economic-equity objective under the same relevance and travel constraints; keep economic weights fixed before held-out evaluation. No economic benefit or novelty established. Detailed stop-to-stop and stop-to-attraction network matrices and graph arrays not mounted in current runtime, so cannot honestly rerun timetable yet. Restore or regenerate these inputs locally under applicable data conditions before integrating full travel-time constraints. Government entrance dataset and KakaoMap research-use permission pending. No main merge.
