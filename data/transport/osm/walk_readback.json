@@ -1,0 +1,41 @@
+{
+  "checked": true,
+  "attraction_rows": 414,
+  "coordinate_exception_rows": 14,
+  "no_duplicate_pairs": true,
+  "distance_lower_bound_passed": true,
+  "private_files": {
+    "annual_summary.csv": {
+      "bytes": 356,
+      "sha256": "89c8131e6fcbfd681830be0d9b04eedee3196a5be4947122b1afdc6690d72ca7"
+    },
+    "broader_egress.csv": {
+      "bytes": 487825,
+      "sha256": "cae6b08a146e7c937f701921ad23fc09a72a7deff95a180f1cc8000947e71366"
+    },
+    "broader_snap.csv": {
+      "bytes": 943961,
+      "sha256": "2c4f4a23d01ad8eb1ebb2918fa8571be6d88a3d18d9d9940ba58f427ddb710d3"
+    },
+    "broader_transfers.csv": {
+      "bytes": 7125777,
+      "sha256": "2a5e044b49a2059d9e7a2456da5018ee09575e46ead1ff2b1702171806c036f5"
+    },
+    "conservative_egress.csv": {
+      "bytes": 423304,
+      "sha256": "154cdd72163250f00995845b7b1834b37541d54715f76cd55b12c5e36b4ec7ff"
+    },
+    "conservative_snap.csv": {
+      "bytes": 906948,
+      "sha256": "7da3b33570c20ee599e09545ca5cf3a6f32e948c3d40fac5edf87ce8020a1ab3"
+    },
+    "conservative_transfers.csv": {
+      "bytes": 3385590,
+      "sha256": "fa9fb4a42b6cfeb33266bc7806ef10fd47c08889ff34f2bfffab4e8a5cd0699f"
+    },
+    "district_summary.csv": {
+      "bytes": 512,
+      "sha256": "5e000fa145a45309e88fa46e85770d60efce96b36c075a9d3bfa563ec2e14f64"
+    }
+  }
+}
