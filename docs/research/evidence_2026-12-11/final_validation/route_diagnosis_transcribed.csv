@@ -1,0 +1,7 @@
+route_id,model_status,diagnosis
+R05,review_required,Attraction snapping threshold exceeded
+R06,unreachable,Different connected components
+R11,review_required,Attraction snapping threshold exceeded
+R12,unreachable,Different connected components
+R17,review_required,Attraction snapping threshold exceeded
+R18,unreachable,Different connected components

@@ -1,0 +1,6 @@
+policy,weighted_need_2025,economic_exposure_pct,retention_pct_rounded
+economic,0.443254,68.747300,98.50
+geographic,0.383333,62.676985,98.94
+district_diversity,0.350702,55.576795,99.93
+mmr,0.351640,55.809568,100.00
+relevance,0.351640,55.809568,100.00

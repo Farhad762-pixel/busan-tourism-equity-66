@@ -1,0 +1,5 @@
+comparator,metric,mean_difference,ci_lower,ci_upper,eligible_unique_queries
+geographic,weighted_need_2025,0.059921,0.027089,0.096568,10
+relevance,weighted_need_2025,0.091614,0.046716,0.136509,10
+district_diversity,weighted_need_2025,0.092553,0.047191,0.139993,10
+mmr,weighted_need_2025,0.091614,0.047093,0.137236,10

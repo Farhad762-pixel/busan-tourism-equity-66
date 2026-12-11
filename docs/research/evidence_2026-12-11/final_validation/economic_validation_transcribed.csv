@@ -1,0 +1,9 @@
+source,metric,sample,n_districts,spearman_rho,exploratory_p_value
+KTO,expenditure_strength_2025,all,16,-0.534388,0.032968
+KTO,expenditure_strength_2025,exclude_Gangseo,15,-0.669202,0.006364
+SBR,sales_trillion_krw,all,16,-0.528481,0.035333
+SBR,sales_trillion_krw,exclude_Gangseo,15,-0.697155,0.003868
+SBR,establishments_thousands,all,16,-0.339093,0.198854
+SBR,establishments_thousands,exclude_Gangseo,15,-0.273016,0.324856
+SBR,approx_sales_per_establishment,all,16,-0.438855,0.089026
+SBR,approx_sales_per_establishment,exclude_Gangseo,15,-0.647380,0.009078
