@@ -1,0 +1,6 @@
+manifest.csv
+monthly.csv
+shares.csv
+*.zip
+panels/
+__pycache__/
