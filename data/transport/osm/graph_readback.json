@@ -1,0 +1,18 @@
+{
+  "conservative": {
+    "nodes": 768209,
+    "edges": 1597712,
+    "asymmetric_directed_edges": 0,
+    "graph_sha256": "ad6a5978e1304095c45844b8ef782954e6746be6f28775ef0c49790b162963e5",
+    "nodes_sha256": "3166647af0de7cd2a47caa8dda4c1d8ac813423952f7a6fa0a5391be76efe48f"
+  },
+  "broader": {
+    "nodes": 858478,
+    "edges": 1833210,
+    "asymmetric_directed_edges": 0,
+    "graph_sha256": "1b274341d0ad778a0412c3d762e69458c29b8093868c183879b2274ca9fe2342",
+    "nodes_sha256": "871764b171e13e69a9e63a44375b089060e3f9ce65b6a419bc9dd6a07b6e7c11"
+  },
+  "conservative_edges_subset_of_broader": true,
+  "synthetic_assertions": "passed"
+}

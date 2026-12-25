@@ -1,0 +1,70 @@
+{
+  "source_bytes": 233753476,
+  "source_sha256": "9b67fc951d535639b2a12e96a0ff069943d6da4d75883e42d377e6f76c7483ab",
+  "counts": {
+    "national_nodes": 31241918,
+    "national_ways": 2909934
+  },
+  "bbox_s_w_n_e": [
+    34.85,
+    128.6,
+    35.7,
+    129.5
+  ],
+  "ways": 107094,
+  "nodes": 908580,
+  "missing_refs": 0,
+  "external_nodes_recovered": 10476,
+  "highway_types": {
+    "residential": 26406,
+    "tertiary": 4222,
+    "secondary": 4502,
+    "trunk": 2048,
+    "primary": 1649,
+    "trunk_link": 1160,
+    "service": 29303,
+    "motorway": 1610,
+    "motorway_link": 1020,
+    "secondary_link": 985,
+    "primary_link": 703,
+    "unclassified": 2125,
+    "tertiary_link": 408,
+    "living_street": 1006,
+    "footway": 12514,
+    "track": 5273,
+    "pedestrian": 791,
+    "road": 18,
+    "steps": 880,
+    "path": 9606,
+    "cycleway": 494,
+    "construction": 237,
+    "services": 17,
+    "rest_area": 17,
+    "bridleway": 1,
+    "raceway": 37,
+    "corridor": 33,
+    "bus_stop": 1,
+    "elevator": 9,
+    "busway": 4,
+    "proposed": 14,
+    "platform": 1
+  },
+  "pilot_ways": {
+    "january": 1024,
+    "march": 1115,
+    "shared": 1013,
+    "unchanged": 864,
+    "changed": 149,
+    "january_only": 11,
+    "march_only": 102
+  },
+  "pilot_nodes": {
+    "january": 4358,
+    "march": 4935,
+    "shared": 4316,
+    "unchanged": 3965,
+    "changed": 351,
+    "january_only": 42,
+    "march_only": 619
+  }
+}

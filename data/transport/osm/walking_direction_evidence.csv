@@ -1,0 +1,6 @@
+uc_seq,origin,reference_exit,reference_minutes,source_url,model_conservative_m,model_broader_m,comparability
+274,Toseong Station,2,5,https://www.busan.go.kr/eng/bsfacility01/795627,,,exit_and_catalog_point_not_matched
+274,Toseong Station,2,10,https://www.bsseogu.go.kr/eng/index.bsseogu?cpath=&menuCd=DOM_000001103004001000,,,exit_and_catalog_point_not_matched
+276,Daeyeon Station,3 or 5,10,https://www.busan.go.kr/eng/bsfacility01/795622,,,exit_and_catalog_point_not_matched
+276,Daeyeon Station,1,12,https://visitbusan.app/en/place/busan-museum,,,catalog_directions_not_independent_and_exit_not_matched
+367,Jungang Station,5,5,https://www.busan.go.kr/eng/bsfacility01/1153719,484.731126,466.226652,exit_and_catalog_point_not_matched

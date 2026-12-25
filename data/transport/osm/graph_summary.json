@@ -1,0 +1,149 @@
+{
+  "input_sha256": "268951821e314cfd4b7794a0010ef429d6b418538f3c2335cdff20ffb3767508",
+  "profiles": {
+    "conservative": {
+      "candidate_ways": 87464,
+      "active_nodes": 768209,
+      "directed_edges": 1597712,
+      "weak_components": 4316,
+      "largest_weak": 160872,
+      "largest_weak_share": 0.20941176164299038,
+      "strong_components": 4316,
+      "largest_strong": 160872,
+      "total_directed_km": 40376.20719113414,
+      "blocked_segment_occurrences": 753,
+      "zero_length_directed_occurrences": 0,
+      "way_decisions": {
+        "included": 87464,
+        "uncertain_main_access": 12252,
+        "unsupported_class": 5252,
+        "access_or_conditional": 1709,
+        "area_indoor_vertical": 415,
+        "separate_sidepath": 2
+      },
+      "catalog_nearest_node_median_m": 28.207173634925983,
+      "district_consistent_nearest_node_within_50m": 152,
+      "district_consistent_nearest_node_within_100m": 189,
+      "pilot": {
+        "january": {
+          "candidate_ways": 780,
+          "active_nodes": 3130,
+          "directed_edges": 6566,
+          "weak_components": 81,
+          "largest_weak": 2166,
+          "largest_weak_share": 0.6920127795527157,
+          "strong_components": 81,
+          "largest_strong": 2166,
+          "total_directed_km": 177.01985073880647,
+          "blocked_segment_occurrences": 6,
+          "zero_length_directed_occurrences": 0,
+          "way_decisions": {
+            "uncertain_main_access": 233,
+            "included": 780,
+            "access_or_conditional": 2,
+            "unsupported_class": 9
+          }
+        },
+        "march": {
+          "candidate_ways": 826,
+          "active_nodes": 3398,
+          "directed_edges": 7114,
+          "weak_components": 80,
+          "largest_weak": 2533,
+          "largest_weak_share": 0.7454384932313125,
+          "strong_components": 80,
+          "largest_strong": 2533,
+          "total_directed_km": 186.23296164611622,
+          "blocked_segment_occurrences": 6,
+          "zero_length_directed_occurrences": 0,
+          "way_decisions": {
+            "uncertain_main_access": 278,
+            "included": 826,
+            "access_or_conditional": 2,
+            "unsupported_class": 9
+          }
+        },
+        "shared_internal_active_nodes": 2684,
+        "pairs": 100,
+        "finite_both": 50,
+        "january_only_finite": 0,
+        "march_only_finite": 5,
+        "neither_finite": 45,
+        "median_absolute_distance_difference_m": 54.14013792743094,
+        "max_absolute_distance_difference_m": 1136.4056373935146
+      }
+    },
+    "broader": {
+      "candidate_ways": 99382,
+      "active_nodes": 858478,
+      "directed_edges": 1833210,
+      "weak_components": 614,
+      "largest_weak": 785103,
+      "largest_weak_share": 0.9145289687097398,
+      "strong_components": 614,
+      "largest_strong": 785103,
+      "total_directed_km": 50845.46957867645,
+      "blocked_segment_occurrences": 773,
+      "zero_length_directed_occurrences": 0,
+      "way_decisions": {
+        "included": 99382,
+        "unsupported_class": 5252,
+        "access_or_conditional": 1709,
+        "area_indoor_vertical": 415,
+        "separate_sidepath": 2,
+        "uncertain_main_access": 334
+      },
+      "catalog_nearest_node_median_m": 26.511097487313222,
+      "district_consistent_nearest_node_within_50m": 158,
+      "district_consistent_nearest_node_within_100m": 189,
+      "pilot": {
+        "january": {
+          "candidate_ways": 1011,
+          "active_nodes": 4025,
+          "directed_edges": 9190,
+          "weak_components": 9,
+          "largest_weak": 3972,
+          "largest_weak_share": 0.986832298136646,
+          "strong_components": 9,
+          "largest_strong": 3972,
+          "total_directed_km": 291.05770500103733,
+          "blocked_segment_occurrences": 6,
+          "zero_length_directed_occurrences": 0,
+          "way_decisions": {
+            "included": 1011,
+            "access_or_conditional": 2,
+            "unsupported_class": 9,
+            "uncertain_main_access": 2
+          }
+        },
+        "march": {
+          "candidate_ways": 1102,
+          "active_nodes": 4602,
+          "directed_edges": 10494,
+          "weak_components": 9,
+          "largest_weak": 4469,
+          "largest_weak_share": 0.9710995219469796,
+          "strong_components": 9,
+          "largest_strong": 4469,
+          "total_directed_km": 310.0545585078698,
+          "blocked_segment_occurrences": 6,
+          "zero_length_directed_occurrences": 0,
+          "way_decisions": {
+            "included": 1102,
+            "access_or_conditional": 2,
+            "unsupported_class": 9,
+            "uncertain_main_access": 2
+          }
+        },
+        "shared_internal_active_nodes": 3286,
+        "pairs": 100,
+        "finite_both": 97,
+        "january_only_finite": 0,
+        "march_only_finite": 0,
+        "neither_finite": 3,
+        "median_absolute_distance_difference_m": 5.752539858200862,
+        "max_absolute_distance_difference_m": 404.01419445654165
+      }
+    }
+  }
+}

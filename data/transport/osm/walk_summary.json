@@ -1,0 +1,152 @@
+{
+  "source_feed_sha256": "3ec452967a95965ce3efee8722568a97b4cce493d863c5af98180ab79267281a",
+  "audit_sha256": "67a02a47db679202b30429e13970ceb5ac576fe1ecf8362a045369df89c25b0d",
+  "stops": 10411,
+  "boarding_stops": 10290,
+  "alighting_stops": 10294,
+  "attractions": 207,
+  "district_consistent": 200,
+  "published_transfer_records": 22,
+  "snap_cap_m": 50.0,
+  "egress_candidate_geometric_m": 800,
+  "egress_search_limit_m": 1500.0,
+  "transfer_candidate_geometric_m": 300,
+  "transfer_search_limit_m": 600.0,
+  "egress_candidate_pairs": 8443,
+  "transfer_candidate_pairs": 96971,
+  "synthetic_assertions": "passed",
+  "profiles": {
+    "conservative": {
+      "graph_sha256": "ad6a5978e1304095c45844b8ef782954e6746be6f28775ef0c49790b162963e5",
+      "nodes_sha256": "3166647af0de7cd2a47caa8dda4c1d8ac813423952f7a6fa0a5391be76efe48f",
+      "stop_snap_counts": {
+        "25": 6077,
+        "50": 8333,
+        "100": 9683
+      },
+      "eligible_attraction_snap_counts": {
+        "25": 111,
+        "50": 160,
+        "100": 189
+      },
+      "stop_offset_m": {
+        "n": 10411,
+        "median": 19.756,
+        "p90": 80.728,
+        "max": 985.95
+      },
+      "attraction_offset_m": {
+        "n": 200,
+        "median": 21.928,
+        "p90": 69.582,
+        "max": 277.535
+      },
+      "egress_finite_within_1500m": 2784,
+      "egress_distance_m": {
+        "n": 2784,
+        "median": 856.538,
+        "p90": 1263.209,
+        "max": 1499.841
+      },
+      "egress_pairs_by_total_walk_m": {
+        "300": 183,
+        "500": 509,
+        "800": 1204
+      },
+      "attractions_with_any_egress_by_total_walk_m": {
+        "300": 71,
+        "500": 96,
+        "800": 111
+      },
+      "transfer_finite_within_600m": 43488,
+      "transfer_distance_m": {
+        "n": 43488,
+        "median": 265.748,
+        "p90": 464.025,
+        "max": 599.91
+      },
+      "transfer_pairs_by_total_walk_m": {
+        "300": 25684,
+        "500": 40572,
+        "600": 43488
+      }
+    },
+    "broader": {
+      "graph_sha256": "1b274341d0ad778a0412c3d762e69458c29b8093868c183879b2274ca9fe2342",
+      "nodes_sha256": "871764b171e13e69a9e63a44375b089060e3f9ce65b6a419bc9dd6a07b6e7c11",
+      "stop_snap_counts": {
+        "25": 10248,
+        "50": 10360,
+        "100": 10390
+      },
+      "eligible_attraction_snap_counts": {
+        "25": 124,
+        "50": 167,
+        "100": 190
+      },
+      "stop_offset_m": {
+        "n": 10411,
+        "median": 9.86,
+        "p90": 16.699,
+        "max": 340.587
+      },
+      "attraction_offset_m": {
+        "n": 200,
+        "median": 18.318,
+        "p90": 64.564,
+        "max": 277.535
+      },
+      "egress_finite_within_1500m": 6555,
+      "egress_distance_m": {
+        "n": 6555,
+        "median": 786.752,
+        "p90": 1125.311,
+        "max": 1498.798
+      },
+      "egress_pairs_by_total_walk_m": {
+        "300": 409,
+        "500": 1209,
+        "800": 3406
+      },
+      "attractions_with_any_egress_by_total_walk_m": {
+        "300": 95,
+        "500": 123,
+        "800": 135
+      },
+      "transfer_finite_within_600m": 91367,
+      "transfer_distance_m": {
+        "n": 91367,
+        "median": 258.556,
+        "p90": 409.039,
+        "max": 599.828
+      },
+      "transfer_pairs_by_total_walk_m": {
+        "300": 58569,
+        "500": 88548,
+        "600": 91367
+      }
+    }
+  },
+  "egress_matched": {
+    "both": 2780,
+    "conservative_only": 4,
+    "broader_only": 3775,
+    "absolute_difference_m": {
+      "n": 2780,
+      "median": 70.453,
+      "p90": 381.204,
+      "max": 1316.592
+    }
+  },
+  "transfer_matched": {
+    "both": 43056,
+    "conservative_only": 432,
+    "broader_only": 48311,
+    "absolute_difference_m": {
+      "n": 43056,
+      "median": 7.795,
+      "p90": 187.645,
+      "max": 553.306
+    }
+  }
+}

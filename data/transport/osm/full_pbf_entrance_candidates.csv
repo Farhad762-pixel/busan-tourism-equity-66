@@ -1,0 +1,10 @@
+uc_seq,osm_node_id,latitude,longitude,distance_to_catalog_m,entrance,barrier,name,foot,access,locked,conservative_node,broader_node,parent_ways,status
+275,9669357954,35.1249113,129.0934164,149.689,main,,,,,,True,True,[],unverified_candidate
+302,11530552843,35.1039333,129.03460990000002,249.729,yes,,,,,,False,False,"[{""way_id"": 1240996819, ""building"": ""yes""}]",unverified_candidate
+302,11530552827,35.1039948,129.0348219,264.144,yes,,,,,,False,False,"[{""way_id"": 1240996817, ""building"": ""yes""}]",unverified_candidate
+302,11530552844,35.1038488,129.0347757,267.467,yes,,,,,,False,False,"[{""way_id"": 1240996821, ""building"": ""yes""}]",unverified_candidate
+302,11530552842,35.103847800000004,129.0348979,277.42,yes,,,,,,False,False,"[{""way_id"": 1240996822, ""building"": ""yes""}]",unverified_candidate
+302,11530552829,35.1038542,129.0350204,287.129,yes,,,,,,False,False,"[{""way_id"": 1240996814, ""building"": ""yes""}]",unverified_candidate
+302,11378003178,35.105901200000005,129.0351819,292.371,main,,,,,,False,False,"[{""way_id"": 1226982084, ""name:ko"": ""반달호텔"", ""name:en"": ""BANDAL HOTEL"", ""building"": ""hotel"", ""tourism"": ""hotel""}]",unverified_candidate
+340,10175206388,35.2040412,129.21290720000002,73.332,main,,,,,,False,False,"[{""way_id"": 474308749, ""name"": ""국립부산과학관"", ""building"": ""yes"", ""tourism"": ""museum"", ""addr:housenumber"": ""59"", ""addr:street"": ""동부산관광6로""}]",unverified_candidate
+2133,11556624368,35.131458200000004,129.11941900000002,157.98,yes,,,,,,False,False,"[{""way_id"": 1243458588, ""name"": ""쏘리낫쏘리"", ""name:ko"": ""쏘리낫쏘리"", ""name:en"": ""Sorry not Sorry"", ""building"": ""retail""}]",unverified_candidate
