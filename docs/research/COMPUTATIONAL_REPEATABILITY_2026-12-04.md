@@ -1,0 +1,7 @@
+# Computational repeatability checkpoint — 2026-12-04 KST
+
+Researcher-provided terminal screenshot reports FINAL REPRODUCTION CHECK: PASS. The supplied verification script checks the earlier 42-file SHA-256 manifest, reruns the preserved stronger-baselines experiment, and compares all three result tables with pandas assert_frame_equal, rtol=1e-10 and atol=1e-10. Original folder: ~/Busan_Research_Evidence/stronger_baselines_20261204_221654/. Rerun: ~/Busan_Research_Evidence/stronger_baselines_20261204_224424/.
+
+Reproduced scenario_results.csv (9,222 rows), query_results.csv (899 rows), model_summary.csv (29 rows). 318 paired scenarios, 31 distinct queries. Same local inputs and environment, not a clean-room or independent rerun. The screenshot confirms the final pass; actual local files are not inspected here. This does not reproduce the upstream raw-data extraction, TEOS construction, network generation, bootstrap or figure pipeline end-to-end. No raw data or participant records included.
+
+Freeze the primary computational results. Remaining steps: private archive, dataset-specific use and redistribution permissions, executable upstream scripts and provenance review, figure inspection, literature novelty verification and updated manuscript/supervisor proposal. Keep human responses separate pending ethics determination; do not claim actual spending gains or human utility. Do not push the unreviewed local working tree.

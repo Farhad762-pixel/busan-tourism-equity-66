@@ -1,0 +1,17 @@
+# Targeted literature and novelty update — 2026-12-04
+
+A targeted web literature check (not a systematic review) identified important overlaps. Sources:
+- https://doi.org/10.3389/fdata.2023.1168692 — multistakeholder tourism recommendation fairness review.
+- https://doi.org/10.1007/s40558-024-00303-1 — sustainability indicator combining emissions, popularity and seasonality.
+- https://www.kpaj.or.kr/_PR/view/?aidx=46350&bidx=4196 — Busan study classifying 242 attractions using 2023 network and surrounding-context data, comparing district industry expenditure; observational, not a tested economic undercapture re-ranking intervention.
+- https://doi.org/10.3389/fdata.2025.1632766 — interdisciplinary tourism fairness review comparing regional benefits with computational diversity/exposure metrics.
+- https://doi.org/10.1080/13683500.2026.2654066 — digital overtourism and concentrated AI destination visibility; abstract/search evidence only, full text unavailable in this check.
+- https://doi.org/10.1177/13548166261488140 — Onder et al. (2026), conceptual chain from AI discovery to demand, spending concentration, multiplier effects and development.
+- https://doi.org/10.1007/s10796-026-10818-z — Dalir (2026), agent-based simulation of AI-mediated tourism choice and eco-economic outcomes.
+- https://www.sciencedirect.com/science/article/pii/S156849462600030X — multistakeholder urban tourism recommendations; abstract/search evidence only.
+- https://doi.org/10.1007/s40558-024-00288-x — sustainable attraction sequences via reinforcement learning.
+- https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003385645 — regional tourism demand differences in Busan, monthly visitor/spending/accommodation analysis.
+
+Bounded contribution: operationalize district-level relative spending undercapture as an explicit historical ranking signal, test retrospective temporal persistence and weighted exposure to 2025 undercapture, and quantify trade-offs with relevance and a modeled historical pedestrian network against relevance, attraction-count, district diversity and content MMR baselines. The components individually are not new. No claim of first-in-world novelty or causal economic impact. The 2025 Busan article makes the broad geographic-economic connection prior art; the 2026 tourism economics paper makes the broad visibility-to-economic-outcomes conceptual chain prior art. Focus on the specific operationalization and empirical evaluation instead.
+
+Existing terminal-reported evidence: 11 persistent priority districts, Spearman 0.9333, fixed historical economic gain over geographic 0.051171 (exploratory bootstrap interval 0.036474–0.065820), 99.599089% TF-IDF retention relative to relevance-only, and 16.38 percentage point modeled network eligibility gap. These are not human utility, causal effects, lost revenue, or actual spending growth. Geographic comparator has about 141 m shorter weighted modeled distance and higher TF-IDF relevance. Data permission inquiry submitted; publication/redistribution and aggregation suitability not confirmed. Human data excluded pending ethics determination. Next: search bibliographic databases and citation chains for directly comparable economic-targeting methods, then manuscript with precise formula/provenance and claims tied to evidence. Local repeatability does not establish independent end-to-end reproduction. No raw records or participant data included.
