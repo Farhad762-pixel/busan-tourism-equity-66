@@ -1,0 +1,47 @@
+{
+  "dataset_monthly_rows": 768,
+  "dataset_attractions": 207,
+  "development_queries": 48,
+  "natural_queries_already_inspected": 36,
+  "chosen_lambda": {
+    "A_relevance": 0.0,
+    "B_attraction_count": 1.95,
+    "B_development_exposure": 1.9,
+    "C_historical_economic": 0.65
+  },
+  "comparisons_C_minus_other": {
+    "A_relevance": {
+      "point_difference": 0.06708314782693364,
+      "paired_bootstrap_95_interval": [
+        0.0342623,
+        0.0965216
+      ],
+      "bootstrap_replications": 1500,
+      "resampling_unit": "query (36 previously inspected development searches)"
+    },
+    "B_attraction_count": {
+      "point_difference": 9.819494496593473e-05,
+      "paired_bootstrap_95_interval": [
+        -0.0034325,
+        0.0034096
+      ],
+      "bootstrap_replications": 1500,
+      "resampling_unit": "query (36 previously inspected development searches)"
+    },
+    "B_development_exposure": {
+      "point_difference": 0.029896105350482427,
+      "paired_bootstrap_95_interval": [
+        0.0060457,
+        0.0576457
+      ],
+      "bootstrap_replications": 1500,
+      "resampling_unit": "query (36 previously inspected development searches)"
+    }
+  },
+  "source_checksums": {
+    "private_database_sha256": "b473a5af782893284fe2371da6ae84e68b7b51ae08ff4a02998ea63529c31a42",
+    "development_queries_sha256": "0c2ac7e3fdb5e7918d375294c2ee50b3a8364c1091c90997ad4b3f2fa9695ef8",
+    "natural_queries_sha256": "8210dda07720dabea2ecc80fe09206b8c48d34b799034dbe41e6bbf53c60a52a"
+  },
+  "artifact_status": "DEVELOPMENT ONLY; NOT held out, NOT independently human-rated, not real visits or spending"
+}

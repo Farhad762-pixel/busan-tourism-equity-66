@@ -1,0 +1,43 @@
+All nine fingerprints matched
+origin            status         
+Busan Station     unreachable        207
+Haeundae Station  review_required      9
+                  screened           177
+                  unreachable         21
+Seomyeon Station  review_required      9
+                  screened           177
+                  unreachable         21
+dtype: int64 origin         status           scenario                     
+Busan Station  review_required  unverified_alternative_origin      9
+               screened         unverified_alternative_origin    177
+               unreachable      unverified_alternative_origin     21
+dtype: int64
+New queries? False rows 9222 index mismatch 0
+Max errors weighted_need_2025       2.220446e-16
+economic_exposure_pct    4.263256e-14
+retention_pct            5.684342e-14
+district_diversity       0.000000e+00
+walking_distance_km      7.105427e-15
+dtype: float64
+ceiling errors ceiling_A    2.220446e-16
+ceiling_B    2.220446e-16
+ceiling_C    2.220446e-16
+ceiling_D    2.220446e-16
+dtype: float64 ceiling_A    0.601013
+ceiling_B    0.541427
+ceiling_C    0.489554
+ceiling_D    0.489554
+dtype: float64
+all 318 31 {'economic': 0.4234114267282819, 'geographic': 0.3722407312580061} 0.0511706954702758 [0.03647411 0.06582021]
+exclude Busan Station 203 31 {'economic': 0.4090114374366266, 'geographic': 0.360117771273068} 0.048893666163558606 [0.03477103 0.06301829]
+New queries? True rows 510 index mismatch 0
+Max errors weighted_need_2025       2.220446e-16
+economic_exposure_pct    2.842171e-14
+retention_pct            2.842171e-14
+district_diversity       0.000000e+00
+walking_distance_km      7.105427e-15
+dtype: float64
+All 510 ID lists and 720 coverage records match
+all 102 10 {'economic': 0.4432544764220524, 'geographic': 0.38333329197520355} 0.05992118444684891 [0.02708944 0.09656844]
+exclude Busan Station 66 10 {'economic': 0.42699296174081774, 'geographic': 0.3679382855351795} 0.05905467620563819 [0.02700118 0.09587033]
+PASS
