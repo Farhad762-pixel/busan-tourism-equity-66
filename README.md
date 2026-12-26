@@ -8,11 +8,13 @@ convenience? This research combines a working attraction-search MVP with
 previously reported offline economic-equity experiments.
 
 **Current evidence status:** the 207-attraction API is reproducible from this
-repository. Published economic results are archived summaries whose arithmetic
-has been checked; the 768-row panel, combined research JSON, original benchmark,
+repository. Published economic results include archived summaries whose arithmetic
+has been checked; the original private district exports were verified on 2026-12-23.
+The 768-row panel, combined research JSON, original benchmark,
 and experiment scripts are not in this checkout. The full economic and distance
 studies have **not** been independently rerun here.
 
+[Verified district input and reproduction README](docs/research/datalab-audit/README.md) ·
 [Audit and inventory](docs/research/AUDIT_2026-11-13.md) ·
 [Data dictionary](docs/data_sources/DATA_DICTIONARY.md) ·
 [Reproduction guide](docs/research/REPRODUCE.md) ·
@@ -39,8 +41,8 @@ The local collector reports **3,072 of 3,072 records valid**, including 406 new 
 | Material | Available in this repository | Verification |
 |---|---|---|
 | Official Busan attractions | 207-row CSV; full 207-item and partial 10-item API JSON | 207 unique IDs, 16 districts, coordinates, exact raw-to-CSV projection checked |
-| District-month panel, 2022–2025 | Reported as 768 rows; **not available here** | Complete dates, missingness, joins and CSV/JSON consistency remain unverified |
-| Historical Data Lab exports | 16 Haeundae files and two city-total files | Inventoried; not a substitute for the 16-district panel |
+| District-month panel, 2022–2025 | Reported as 768 rows; **not available here** | 768 cells per indicator checked against private processed CSVs; full combined JSON consistency not checked |
+| Historical Data Lab exports | 16 Haeundae files; obsolete city-total duplicates removed | Inventoried; not a substitute for the 16-district panel |
 | Economic experiment outputs | Small archived CSV summary tables | Arithmetic and aggregate exposure concentration checked |
 | Literature/manuscript | Markdown reports; empty reference template | Original article draft and verified literature still needed |
 
@@ -50,11 +52,15 @@ The attraction cleaner maps raw fields and removes exact duplicate full records;
 no raw data are edited or missing text imputed. The current CSV has 207 records
 and no duplicate IDs. Optional text gaps are documented in the dictionary.
 
-**Data warning:** `data/raw/foreign_spending_raw.csv` is identical to the visitor
-file and contains visitor counts, not spending. Both have only Busan city totals
-for October 2025–September 2026. They must not be used as the research panel.
-Haeundae total-consumption headers use million KRW; industry data use thousand
-KRW. Original foreign-card filter settings need confirmation.
+**Data correction (2026-12-26):** Removed `data/raw/foreign_spending_raw.csv` and
+`data/raw/foreign_visitors_raw.csv` from main. They were byte-identical city visitor
+counts for October 2025–September 2026 and neither was used in the district study.
+The original 2022–2025 district exports remain private. Their filenames indicate
+2026-11-09 acquisition; the official dashboard identifies the foreign visitor
+and foreign credit-card spending indicators. The [input verification README](docs/research/datalab-audit/README.md)
+records source settings, checksums, the verified headline shares and replay instructions.
+Haeundae legacy total-consumption headers use million KRW; industry data use thousand KRW.
+Earlier dated documents and Git history remain historical records.
 
 The KTO demand-index CSV is published under the two checked public API catalog permissions described in the dated log. Other existing files are preserved; their presence in Git does not establish reuse rights. New raw data,
 private panels, combined JSON and credentials are ignored pending review.
@@ -181,7 +187,7 @@ missing benchmark or treat summary arithmetic as an independent rerun.
 - `src/api/`: existing FastAPI prototype, unchanged in the audit.
 - `src/analysis/`: tested concentration and exposure metrics.
 - `scripts/`, `tests/`: read-only auditing, demonstration, figure creation and checks.
-- `data/`: existing files preserved in place; private additions ignored.
+- `data/`: obsolete duplicate pair removed; other existing files preserved; private additions ignored.
 - `experiments/`, `results/tables/`: existing archived summaries, unchanged.
 - `results/figures/`, `results/reports/`: explicitly labeled derived artifacts.
 - `docs/data_sources/`: dictionary and baseline manifest.

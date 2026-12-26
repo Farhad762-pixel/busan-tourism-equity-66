@@ -137,7 +137,6 @@ def validate_historical_exports():
     """Structural checks cannot establish the original download selections."""
     reports = []
     paths = sorted((ROOT / "data/raw/tourism_spending/haeundae").glob("*.csv"))
-    paths += [ROOT / "data/raw/foreign_visitors_raw.csv", ROOT / "data/raw/foreign_spending_raw.csv"]
     for path in paths:
         _, columns, rows = csv_rows(path)
         numeric = [key for key in columns if "소비" in key or key == "방문자 수"]
@@ -180,13 +179,13 @@ def audit():
     for r in records:
         if r["bytes"]:
             by_hash[r["sha256"]].append(r["path"])
-    visitor = ROOT / "data/raw/foreign_visitors_raw.csv"
-    spending = ROOT / "data/raw/foreign_spending_raw.csv"
+    obsolete = [ROOT / "data/raw/foreign_visitors_raw.csv", ROOT / "data/raw/foreign_spending_raw.csv"]
     return dict(schema_version=1, inventory=records,
                 duplicate_file_groups=[v for v in by_hash.values() if len(v) > 1],
                 attractions=validate_attractions(),
                 historical_exports=validate_historical_exports(),
-                mislabeled_spending_equals_visitors=visitor.read_bytes() == spending.read_bytes(),
+                obsolete_city_exports_present=[p.relative_to(ROOT).as_posix() for p in obsolete if p.exists()],
+                district_input_verification="see docs/research/datalab-audit/README.md",
                 research_reproduction=dict(status="blocked_missing_inputs",
                     missing=["768-row district-month panel", "combined research JSON", "48 benchmark queries and categories",
                              "archived economic and accessibility scripts", "station coordinates and detailed policies", "manuscript and figures"]),
@@ -221,7 +220,7 @@ def main():
                 content = subprocess.check_output(["git", "show", f"{revision}:{name}"], cwd=ROOT)
                 writer.writerow(dict(revision=revision, path=name, bytes=len(content), sha256=hashlib.sha256(content).hexdigest()))
     print(json.dumps({k: v for k, v in report.items() if k != "inventory"}, ensure_ascii=False, indent=2))
-    return 1 if report["attractions"]["errors"] or any(
+    return 1 if report["attractions"]["errors"] or report["obsolete_city_exports_present"] or any(
         row["errors"] for row in report["historical_exports"]
     ) else 0
 

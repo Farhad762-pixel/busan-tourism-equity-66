@@ -1,5 +1,7 @@
 # Reproduction guide
 
+**Update 2026-12-26:** For the verified private 2022–2025 district exports, follow the [district input audit and replay instructions](datalab-audit/README.md). The older missing-input checklist below describes the earlier public-checkout audit, not the current private data verification. No raw export is required to run the public repository validator.
+
 Python 3.12 was used for this audit. Run commands from the repository root.
 The pinned direct dependencies are in `requirements*.txt`; transitive packages
 are not yet locked, so a future exact-environment archive remains desirable.

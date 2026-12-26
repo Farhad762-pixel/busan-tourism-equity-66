@@ -15,8 +15,13 @@ from src.clean_attractions import export_attractions, SOURCE
 class DatasetTests(unittest.TestCase):
     def test_historical_export_structure_not_provenance(self):
         reports = validate_historical_exports()
-        self.assertEqual(len(reports), 18)
+        self.assertEqual(len(reports), 16)
         self.assertTrue(all(not row['errors'] for row in reports))
+
+    def test_obsolete_city_exports_absent(self):
+        root = Path(__file__).resolve().parents[1]
+        for name in ('foreign_visitors_raw.csv', 'foreign_spending_raw.csv'):
+            self.assertFalse((root / 'data/raw' / name).exists(), name)
 
     def test_cleaner_does_not_overwrite_existing_data(self):
         with tempfile.TemporaryDirectory() as folder:

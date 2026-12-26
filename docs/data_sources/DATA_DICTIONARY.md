@@ -1,5 +1,7 @@
 # Data dictionary and interpretation
 
+**Update 2026-12-26:** The two obsolete city-level CSVs in the historical table below were removed from current main. The original private 16-district, 48-month exports have since been verified against both processed CSVs. See the [current input audit](../research/datalab-audit/README.md) for actual indicator labels, units, acquisition date and reproducibility.
+
 Audit date: 2026-11-13 (Asia/Seoul). This dictionary describes available files;
 it does not certify the unavailable 768-row panel. Exact headers, row counts,
 missing values, date ranges and hashes are in the generated local inventory:
